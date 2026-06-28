@@ -1,0 +1,45 @@
+.accessories-customizer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.accessories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  gap: 8px;
+}
+
+.accessory-btn {
+  padding: 8px 10px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.accessory-btn:hover {
+  border-color: #667eea;
+  background: #f0f0ff;
+}
+
+.accessory-btn.active {
+  border-color: #667eea;
+  background: #667eea;
+  color: white;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.accessories-count {
+  text-align: center;
+  color: #667eea;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px;
+  background: #f0f0ff;
+  border-radius: 8px;
+  margin-top: 10px;
+}

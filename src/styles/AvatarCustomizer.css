@@ -1,0 +1,37 @@
+.customizer-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.customizer-panel h2 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.customizer-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.customizer-section {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.customizer-section:hover {
+  border-color: #667eea;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.1);
+}
+
+.customizer-section h3 {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
